@@ -1,0 +1,211 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   SHIFTLOOM DESIGN TOKENS
+   ═══════════════════════════════════════════════════════════════════════════
+   Single source of truth for the brand.
+   Change values here to retheme the entire product.
+
+   SECTIONS
+   1. Brand palette       — named colour stops
+   2. Semantic colours    — roles (background, primary, border, etc.)
+   3. Concept-C palette   — light/cream overview theme
+   4. Typography          — font families & scale
+   5. Spacing             — base unit & named steps
+   6. Dark-mode overrides — .dark selector
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+:root {
+
+  /* ── 1. Brand palette ──────────────────────────────────────────────────── */
+  /* Edit these to change the core brand colours throughout the product.      */
+
+  --nero: 0 0% 11%;
+  /* near-black: primary dark surface      */
+  --nero-deep: 0 0% 6%;
+  /* deepest background (body / page root) */
+  --nero-secondary: 0 0% 14.5%;
+  /* slightly lifted dark surface          */
+  --yin-mist: 0 0% 23%;
+  /* mid-grey: borders, dividers           */
+  --yin-mist-light: 0 0% 26%;
+  /* lighter mid-grey                      */
+
+  --pool-tiles: 212 121% 55%;
+  /* primary accent — cyan / sky blue      */
+  --ember: 30 100% 54%;
+  /* secondary accent — warm amber-yellow  */
+  --coral-dust: 48 39% 96%;
+  /* tertiary accent — light cream / peach */
+  --warm-cream: 60 50% 99%;
+  /* near-white text & light surfaces      */
+  --warm-cream-muted: 48 20% 60%;
+  /* dimmed warm-cream for disabled states */
+
+  /* ── 2. Semantic colours ──────────────────────────────────────────────── */
+  /* These map brand palette values to UI roles.                             */
+  /* Prefer changing the brand palette above; only change these for          */
+  /* role-specific overrides.                                                */
+
+  --background: 0 0% 9.4%;
+  --background-secondary: 0 0% 14.5%;
+  --foreground: 50 40% 94%;
+
+  --card: 0 0% 14.5%;
+  --card-foreground: 50 40% 94%;
+
+  --popover: 0 0% 11%;
+  --popover-foreground: 50 40% 94%;
+
+  --primary: 212 121% 55%;
+  /* maps to pool-tiles hue */
+  --primary-foreground: 0 0% 2%;
+
+  --secondary: 0 72% 42%;
+  --secondary-foreground: 50 40% 94%;
+
+  --muted: 0 0% 16%;
+  --muted-foreground: 50 35% 70%;
+
+  --accent: 173 29% 95%;
+  --accent-foreground: 0 0% 6%;
+
+  --destructive: 0 72% 42%;
+  --destructive-foreground: 50 40% 94%;
+
+  --border: 0 0% 22%;
+  --border-strong: 0 0% 28%;
+  --border-divider: 0 0% 14.5% / 0.6;
+  --input: 0 0% 14%;
+  --ring: 212 121% 55%;
+
+  --radius: 0;
+  /* sharp corners throughout — change to e.g. 6px for rounded */
+
+  --grid-line: 0 0% 22%;
+  --grid-line-strong: 0 0% 40%;
+
+  /* Sidebar */
+  --sidebar-background: 0 0% 11%;
+  --sidebar-foreground: 50 40% 94%;
+  --sidebar-primary: 212 121% 55%;
+  --sidebar-primary-foreground: 0 0% 6%;
+  --sidebar-accent: 0 0% 14%;
+  --sidebar-accent-foreground: 50 40% 94%;
+  --sidebar-border: 0 0% 16%;
+  --sidebar-ring: 212 121% 55%;
+
+  /* ── 3. Concept-C palette (light / cream overview) ───────────────────── */
+  /* Used by .cc-dash and all .cc-* component classes.                       */
+
+  --cc-bg: #f0f0f0;
+  /* overview dashboard background         */
+  --cc-cream: #fcfcf6;
+  /* landing / warm-white surface          */
+  --cc-text: #040321;
+  /* near-black body text                  */
+  --cc-text-dim: rgba(4, 3, 33, 0.60);
+  --cc-text-faint: rgba(4, 3, 33, 0.58);
+  --cc-border: rgba(4, 3, 33, 0.10);
+  --cc-border-strong: rgba(4, 3, 33, 0.20);
+
+  /* Nero opacity scale — use these instead of inline rgba(4,3,33,...) literals */
+  --cc-nero-03: rgba(4, 3, 33, 0.03);
+  --cc-nero-04: rgba(4, 3, 33, 0.04);
+  --cc-nero-05: rgba(4, 3, 33, 0.05);
+  --cc-nero-06: rgba(4, 3, 33, 0.06);
+  --cc-nero-07: rgba(4, 3, 33, 0.07);
+  --cc-nero-08: rgba(4, 3, 33, 0.08);
+  --cc-nero-09: rgba(4, 3, 33, 0.09);
+  --cc-nero-10: rgba(4, 3, 33, 0.10);
+  --cc-nero-12: rgba(4, 3, 33, 0.12);
+  --cc-nero-15: rgba(4, 3, 33, 0.15);
+  --cc-nero-20: rgba(4, 3, 33, 0.20);
+  --cc-nero-25: rgba(4, 3, 33, 0.25);
+  --cc-nero-30: rgba(4, 3, 33, 0.30);
+  --cc-nero-35: rgba(4, 3, 33, 0.35);
+  --cc-nero-40: rgba(4, 3, 33, 0.40);
+  --cc-nero-45: rgba(4, 3, 33, 0.45);
+  --cc-nero-55: rgba(4, 3, 33, 0.55);
+  --cc-nero-58: rgba(4, 3, 33, 0.58);
+  --cc-nero-60: rgba(4, 3, 33, 0.60);
+  --cc-nero-62: rgba(4, 3, 33, 0.62);
+  --cc-nero-70: rgba(4, 3, 33, 0.70);
+  --cc-nero-80: rgba(4, 3, 33, 0.80);
+  --cc-nero-100: rgba(0, 0, 0, 0.8);
+
+  /* Integration brand colors */
+  --clickup-purple: #7B68EE;
+  --clickup-purple-05: rgba(123, 104, 238, 0.05);
+  --clickup-purple-10: rgba(123, 104, 238, 0.10);
+  --clickup-purple-30: rgba(123, 104, 238, 0.30);
+  --clickup-purple-40: rgba(123, 104, 238, 0.40);
+  --clickup-purple-50: rgba(123, 104, 238, 0.50);
+  --clickup-purple-70: rgba(123, 104, 238, 0.70);
+  --cc-insight-red: #ED0707;
+  /* critical / risk insight               */
+  --cc-insight-orange: #FA8D39;
+  /* warning insight                       */
+  --cc-insight-blue: #5abce4;
+  /* informational insight                 */
+  --cc-sidebar-bg: #e2e2e2;
+  /* narrow sidebar                        */
+  --cc-sidebar-text: #040321;
+
+  /* ── 4. Typography ────────────────────────────────────────────────────── */
+  /* Font families — change here to swap typefaces site-wide.               */
+
+  --font-display: 'DIN Condensed', 'DIN', 'Arial Narrow', sans-serif;
+  /* headings, brand wordmark, accents */
+  --font-body: 'futura-pt', 'Futura', 'Century Gothic', sans-serif;
+  /* body copy and UI */
+  --font-accent: 'DIN Condensed', 'DIN', 'Arial Narrow', sans-serif;
+  /* large numeric/stat callouts */
+  --font-ui: 'futura-pt', 'Futura', 'Century Gothic', sans-serif;
+  --font-ui-weight: 300;
+  /* Concept-C light theme UI   */
+
+  /* Font sizes — responsive hero/section copy.                              */
+  /* Uses clamp(min, preferred-vw, max) for fluid scaling.                  */
+
+  --fs-hero-title: clamp(2rem, 5vw, 3.8rem);
+  /* h1 on landing hero         */
+  --fs-hero-hook: clamp(1.05rem, 2.2vw, 1.3rem);
+  /* hook / sub-headline        */
+  --fs-hero-body: clamp(0.9rem, 1.5vw, 1.05rem);
+  /* supporting copy            */
+
+  /* ── 5. Spacing ───────────────────────────────────────────────────────── */
+
+  --section-gap: 120px;
+  --spacing-unit: 8px;
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 32px;
+  --spacing-xl: 34px;
+  --spacing-2xl: 34px;
+}
+
+/* ── 6. Dark-mode overrides ──────────────────────────────────────────────── */
+/* Applied when <html class="dark"> is set (next-themes).                    */
+
+.dark {
+  --background: 0 0% 12%;
+  --foreground: 48 45% 94%;
+  --card: 0 0% 15%;
+  --card-foreground: 48 45% 94%;
+  --popover: 0 0% 13%;
+  --popover-foreground: 48 45% 94%;
+  --primary: 212 121% 55%;
+  --primary-foreground: 0 0% 8%;
+  --secondary: 0 72% 42%;
+  --secondary-foreground: 48 45% 94%;
+  --muted: 0 0% 18%;
+  --muted-foreground: 48 15% 55%;
+  --accent: 173 29% 95%;
+  --accent-foreground: 0 0% 8%;
+  --destructive: 0 72% 42%;
+  --destructive-foreground: 48 45% 94%;
+  --border: 0 0% 22%;
+  --input: 0 0% 16%;
+  --ring: 197 85% 68%;
+}
