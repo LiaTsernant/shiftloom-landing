@@ -1,3 +1,6 @@
+/* Entry point for all styles. Lives in app/ because Next.js App Router loads it via layout.tsx.
+   Portable design files (tokens, responsive, themes) live in src/styles/ and are imported below. */
+
 /* Design tokens — colours, fonts, spacing. Edit src/styles/tokens.css to retheme. */
 @import '../styles/tokens.css';
 /* Responsive breakpoints and third-party overrides */

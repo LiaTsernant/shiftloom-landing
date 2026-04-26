@@ -1,3 +1,4 @@
+/* Lives in src/styles/ (not app/) so it stays portable and framework-agnostic. Imported by globals.css. */
 /* ═══════════════════════════════════════════════════════════════════════════
    SHIFTLOOM DESIGN TOKENS
    ═══════════════════════════════════════════════════════════════════════════
